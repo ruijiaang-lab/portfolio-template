@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal Portfolio — 展示个人介绍、项目经历、作品集、联系方式和社交账号。"
+    />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="./portfolio/styles.css?v=20260519-portfolio-root" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回个人站首页">
+        <span class="brand-mark">
+          <img id="brand-avatar" alt="" />
+          <span class="avatar-fallback">J</span>
+        </span>
+        <span class="brand-text">Jerry</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about">介绍</a>
+        <a href="#experience">经历</a>
+        <a href="#work">作品</a>
+        <a href="#contact">联系</a>
+        <a href="./relay.html">业务</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-eyebrow"></p>
+          <h1 id="hero-title"></h1>
+          <p class="hero-summary" id="hero-summary"></p>
+          <div class="hero-actions" id="hero-actions"></div>
+        </div>
+
+        <aside class="profile-panel" aria-label="个人概览">
+          <div class="portrait-visual" aria-hidden="true">
+            <img id="portrait-avatar" alt="" />
+            <span id="portrait-initials">J</span>
+            <strong class="portrait-name" id="portrait-name">Jerry</strong>
+          </div>
+          <div class="profile-meta" id="profile-meta"></div>
+        </aside>
+      </section>
+
+      <section class="section-block" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">个人介绍</h2>
+        </div>
+        <div class="about-grid">
+          <div class="section-lead about-story" id="about-text"></div>
+          <div class="stats-grid" id="stats-grid"></div>
+        </div>
+      </section>
+
+      <section class="section-block" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="section-kicker">Experience</p>
+          <h2 id="experience-title">项目经历</h2>
+        </div>
+        <div class="timeline" id="experience-list"></div>
+      </section>
+
+      <section class="section-block" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-kicker">Portfolio</p>
+          <h2 id="work-title">作品集</h2>
+        </div>
+        <div class="work-grid" id="work-list"></div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">合作交流学习</h2>
+          <p id="contact-text"></p>
+        </div>
+        <div class="contact-board" aria-label="联系方式">
+          <div class="contact-methods" id="contact-methods"></div>
+          <div class="contact-links" id="contact-links"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span id="footer-name"></span>
+      <span id="footer-note"></span>
+    </footer>
+
+    <script src="./portfolio-root.js?v=20260519-portfolio-root"></script>
+  </body>
+</html>

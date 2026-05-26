@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="联系方式页面，用于需求对接和合作交流。"
+    />
+    <title>联系我 | Portfolio</title>
+    <link rel="stylesheet" href="./styles.css?v=contact" />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./index.html#top" aria-label="返回首页">
+          <span class="brand-mark has-avatar" aria-hidden="true">
+            <img src="./assets/avatar-small.jpg" alt="" />
+          </span>
+          <span class="brand-text">
+            <strong>Your Name</strong>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="打开菜单"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-links" id="primary-nav" aria-label="主导航">
+          <a href="./index.html#about">介绍</a>
+          <a href="./index.html#experience">经历</a>
+          <a href="./index.html#work">作品</a>
+          <a href="./contact.html" aria-current="page">联系我</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section contact-page" aria-labelledby="contact-page-title">
+        <div class="section-heading">
+          <p class="kicker">Contact</p>
+          <h1 id="contact-page-title">联系我</h1>
+          <p class="section-lead">
+            你可以通过以下方式联系我，建议备注来意。
+          </p>
+        </div>
+
+        <div class="contact-page-panel">
+          <div class="contact-page-copy">
+            <span class="station-chip">Get In Touch · 联系方式</span>
+            <h2>先说清楚你的需求，我来判断怎么合作。</h2>
+            <p>
+              如果你有项目合作、技术咨询、内容合作或其他需求，可以直接通过下面的方式联系我。
+            </p>
+          </div>
+
+          <ul class="contact-page-list" aria-label="可以聊的方向">
+            <li>项目合作</li>
+            <li>技术咨询</li>
+            <li>内容合作</li>
+            <li>社群交流</li>
+            <li>其他需求</li>
+          </ul>
+
+          <article class="contact-direct-card" aria-labelledby="direct-contact-title">
+            <div class="contact-card-head">
+              <span class="avatar has-avatar" aria-hidden="true">
+                <img src="./assets/avatar-small.jpg" alt="" />
+              </span>
+              <div>
+                <strong id="direct-contact-title">直接联系我</strong>
+                <span>添加时请备注来意</span>
+              </div>
+            </div>
+
+            <div class="direct-contact-list">
+              <div>
+                <span>💬 微信</span>
+                <strong>your_wechat_id</strong>
+                <button type="button" data-copy="your_wechat_id">复制</button>
+              </div>
+              <div>
+                <span>✈️ Telegram</span>
+                <strong>@your_tg</strong>
+                <button type="button" data-copy="@your_tg">复制</button>
+              </div>
+              <div>
+                <span>𝕏 X / Twitter</span>
+                <strong>@your_x</strong>
+                <a href="https://x.com/your_x" target="_blank" rel="noopener noreferrer">打开</a>
+              </div>
+              <div>
+                <span>✉️ 邮箱</span>
+                <strong>your@email.com</strong>
+                <button type="button" data-copy="your@email.com">复制</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="contact-page-actions">
+            <a class="button primary" href="./index.html#top">
+              <span>返回首页</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span id="footer-year"></span>
+      <nav class="footer-links" aria-label="页脚导航">
+        <a href="./index.html#top">返回首页</a>
+      </nav>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./script.js?v=contact"></script>
+  </body>
+</html>
